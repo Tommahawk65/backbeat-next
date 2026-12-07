@@ -257,16 +257,17 @@ body:has(dialog.enquiry-dialog[open]) {
   }
 }
 
+/* Opacity + transform only: both run on the compositor. A filter (blur,
+   saturate) here forced every gallery photo to repaint on every scroll
+   frame, which made scrolling stutter through the gallery. */
 @keyframes reveal-photo {
   from {
     opacity: 0;
     transform: scale(0.94);
-    filter: blur(8px) saturate(0.8);
   }
   to {
     opacity: 1;
     transform: scale(1);
-    filter: blur(0) saturate(1);
   }
 }
 

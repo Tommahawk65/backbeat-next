@@ -104,7 +104,7 @@ export function Header() {
 
   return (
     <>
-      <header className="sticky top-0 z-50 w-full border-b border-white/5 bg-primary-dark/90 backdrop-blur supports-[backdrop-filter]:bg-primary-dark/75">
+      <header className="sticky top-0 z-50 w-full border-b border-white/5 bg-primary-dark/95">
         <div className="mx-auto flex max-w-7xl items-center justify-between px-4 py-2 sm:px-6 sm:py-3">
         <Link
           href="/"
