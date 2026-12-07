@@ -36,8 +36,14 @@ export function WherePlay() {
             Wedding bands across the south.
           </h2>
           <p className="mt-6 text-base leading-relaxed text-zinc-600 sm:text-lg">
-            Based in Southampton, covering everywhere within two and a half
-            hours of base. Pick your county for local venues, set timings,
+            Based in{" "}
+            <Link
+              href="/wedding-bands/southampton"
+              className="underline decoration-zinc-300 underline-offset-4 transition hover:text-accent hover:decoration-accent"
+            >
+              Southampton
+            </Link>
+            , covering everywhere within two and a half hours of base. Pick your county for local venues, set timings,
             curfews and the way a Backbeat wedding plays in your area.
           </p>
         </div>

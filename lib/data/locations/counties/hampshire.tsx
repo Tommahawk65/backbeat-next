@@ -60,8 +60,19 @@ export const hampshire: CountyRecord = {
           Backbeat is a Hampshire-based live wedding band. The players
           grew up gigging across the county, and most weeks of the
           season we&rsquo;re playing somewhere between the New Forest
-          and the Meon Valley: Winchester, Southampton, Portsmouth, the
-          Solent coast and the South Downs edge. Home ground.
+          and the Meon Valley:{" "}
+          <Link href="/wedding-bands/winchester" className={linkClass}>
+            Winchester
+          </Link>
+          ,{" "}
+          <Link href="/wedding-bands/southampton" className={linkClass}>
+            Southampton
+          </Link>
+          ,{" "}
+          <Link href="/wedding-bands/portsmouth" className={linkClass}>
+            Portsmouth
+          </Link>
+          , the Solent coast and the South Downs edge. Home ground.
         </p>
         <p>
           Being Hampshire-based rather than Hampshire-serving is a
